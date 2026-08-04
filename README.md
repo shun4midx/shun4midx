@@ -48,6 +48,10 @@ As a habit, I mostly work on private repositories separate from the main reposit
 <p align="center">
   <a href="https://github.com/shun4midx/Shun4miTeX"><img src="https://shun4midx.vercel.app/api/pin/?username=shun4midx&repo=Shun4miTeX&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=3"></a>
   <a href="https://github.com/shun4midx/dinitz-visualizer"><img src="https://shun4midx.vercel.app/api/pin/?username=shun4midx&repo=dinitz-visualizer&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=3"></a>
+</p>
+
+### Templates I Use
+<p align="center">
   <a href="https://github.com/shun4midx/LaTeX-Template"><img src="https://shun4midx.vercel.app/api/pin/?username=shun4midx&repo=LaTeX-Template&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=3"></a>
   <a href="https://github.com/shun4midx/Pink-Purple-Blue-VSCode-Theme"><img src="https://shun4midx.vercel.app/api/pin/?username=shun4midx&repo=Pink-Purple-Blue-VSCode-Theme&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=3"></a>
 </p>
