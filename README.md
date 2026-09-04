@@ -32,9 +32,13 @@ As a habit, I mostly work on private repositories separate from the main reposit
 </details>
 
 ### HyperLogLog Autocorrection Projects
+#### Newest Projects
 <p align="center">
   <a href="https://github.com/shun4midx/HyperLogLogPlusPlus-Autocorrect"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=HyperLogLogPlusPlus-Autocorrect&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=3"></a>
-  <br>
+</p>
+
+#### Legacy Projects
+<p align="center">
   <a href="https://github.com/shun4midx/FQ-HyperLogLog-Autocorrect"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HyperLogLog-Autocorrect&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8"></a>
   <a href="https://github.com/shun4midx/FQ-HLL-Keyboard"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HLL-Keyboard&layout=compact&title_color=ff73e8&text_color=94b1ff&bg_color=110e45&border_color=ff73e8&description_lines_count=3"></a>
 </p>
