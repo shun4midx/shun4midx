@@ -49,6 +49,7 @@ As a habit, I mostly work on private repositories separate from the main reposit
 <p align="center">
   <a href="https://github.com/shun4midx/Taipei-MRT-Scheduler"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Taipei-MRT-Scheduler&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8"></a>
   <a href="https://github.com/shun4midx/Taipei-MRT-Scheduler-App"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Taipei-MRT-Scheduler-App&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=3"></a>
+  <a href="https://github.com/shun4midx/Taipei-MRT-TS-Library"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Taipei-MRT-TS-Library&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=3"></a>
 </p>
 
 ### Notable Miscellaneous Work
