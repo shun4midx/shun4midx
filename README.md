@@ -17,6 +17,8 @@ Shun4midx is canonically read as "Tsunami Index" or "Shunami Decks", please don'
 
 > I'm also formerly known as 翔海, and thus any work created before or during June of 2026 may contain that name.
 
+In terms of CS, I am especially interested in Graph Algorithms, Probabilistic Sketching, Coding Theory, and other cool areas of Theoretical Computer Science. I love coding things that bridge theory with application, often in C++, and a lot of my work centers around algorithmic design rather than visual interfaces.
+
 ## Projects
 As a habit, I mostly work on private repositories separate from the main repository until they seem to be near production. I'm working on a few projects at the moment, but they all don't feel ready to be published yet, so that's why I seem to be dormant and inactive. :)
 <details>
@@ -115,7 +117,7 @@ Here are my public notes I offered during **Spring 2026**, **Fall 2025**, **Spri
 English and Japanese are what I typically use online! I also am fluent in Mandarin (Traditional Chinese), Cantonese, French, and German, but I may not be as natural when writing in those languages. I also speak some Dutch and Korean. However, feel free to use any of these languages I listed to communicate with me :)
 
 ## Interests
-I love algorithms, Rubik's cubes, listening to music, composing music, and reading cool math in my free time on my own (Although I would be really happy to discuss with others too!).
+I love algorithms, Rubik's cubes, listening to music, composing music, and reading cool math in my free time on my own (Although I would be really happy to discuss with others too!). I love anything related to Complex Analysis, Abstract Algebra, Number Theory, and all things discrete.
 
 <p align="right">
   <a href="mailto:shun4midx@gmail.com"><img src="https://static.vecteezy.com/system/resources/previews/022/484/516/non_2x/google-mail-gmail-icon-logo-symbol-free-png.png" alt="gmail" width="40" height="40"/></a>
