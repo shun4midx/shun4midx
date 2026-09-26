@@ -7,7 +7,7 @@
 </p>
 
 ## Who is Shun?
-I don't know either. Hm. Heard he likes C++ too much and always wears his black headphones though. Oh, and he is a senior Computer Science student.
+I heard he likes C++ too much and always wears his black headphones. Oh, and he is a senior Computer Science student.
 
 You may usually see me as @shun4midx online, I usually use "shun4mi" or "shun4" for a lot of my less formal work as a sort of trademark.
 
@@ -20,18 +20,7 @@ Shun4midx is canonically read as "Tsunami Index" or "Shunami Decks", please don'
 In terms of CS, I am especially interested in Graph Algorithms, Probabilistic Sketching, Coding Theory, and other cool areas of Theoretical Computer Science. I love coding things that bridge theory with application, often in C++, and a lot of my work centers around algorithmic design rather than visual interfaces.
 
 ## Projects
-As a habit, I mostly work on private repositories separate from the main repository until they seem to be near production. I'm working on a few projects at the moment, but they all don't feel ready to be published yet, so that's why I seem to be dormant and inactive. :)
-<details>
-  <summary><b>More Details on Current Projects</b></summary>
-  <ul>
-   <li>My main work thus far has been on my <a href="https://github.com/shun4midx/FQ-HyperLogLog-Autocorrect">Frequency-Quantized HyperLogLog Autocorrect</a> project and an <a href="https://github.com/shun4midx/FQ-HLL-Keyboard">Android keyboard</a> which uses this algorithm as autocorrection. This autocorrection algorithm modifies the probabilistic data structure HyperLogLog to do non-traditional fuzzy autocorrection. (Credits to my Advanced Data Structures group members before I expanded our final project here too)</li>
-   <li>I'm now mainly working on my <a href="https://github.com/shun4midx/Taipei-MRT-Scheduler">Taipei MRT Scheduler</a>, which is inspired from me being an "MRT nerd" (捷運迷). It aims to be an offline (No Wi-Fi) version of the current Taipei MRT app, that has real-time, minute-level ETA approximation, by explicitly accounting for train waiting time. It also provides more meaningful variants of MRT routes rather than just the fastest or lowest interchange ones, including tradeoffs that MRT nerds actually care about, such as avoiding or specifically including certain stations or lines, and even custom routing and their costs. I also plan to include information about train arrival music at stations. I’m currently building the core logic and other related functionalities in C++, while simultaneously turning it into an <a href="https://github.com/shun4midx/Taipei-MRT-Scheduler-App">Android app</a></li>
-   <li>I'm mainly also working on <a href="https://github.com/shun4midx/Shun4miTeX">Shun4miTeX</a>, which is Discord bot for rendering LaTeX and natural math notation, into formal TeX-like images as outputs, written in <a href="https://dpp.dev/">D++ (A C++ library for Discord)</a>! It also includes a basic scientific calculator for convenience of calculation! I hope to be able to make discussing math on Discord be both accessible towards math enthusiasts, and also those who may not be as familiar with LaTeX but still want TeX-like outputs</li>
-   <li>I'm also working on <a href="https://github.com/shun4midx/TextInTeX">TextInTeX</a>, a mini project library that turns text-based LaTeX and natural notation into copy-pasteable natural looking mathematical text. I plan to create a Discord bot and web version for it too in the future</li>
-   <li>I'm also working on a Music Theory Tool aimed for Musical Composers (Part of my Shun4MIDI project) as someone who used to <a href="https://youtu.be/fNU0zx5wI3Q">compose music in high school</a></li>
-   <li>I'm also working on <a href="https://github.com/shun4midx/Shun4MIDI-Bot">a Discord bot for Shun4MIDI</a> coded in <a href="https://dpp.dev/">D++ (A C++ library for Discord)</a>!</li>
-  </ul>
-</details>
+As a habit, I mostly work on private repositories separate from the main repository until they seem to be near production. I'm working on a few projects at the moment, but they all don't feel ready to be published yet :)
 
 ### HyperLogLog Autocorrection Projects
 #### Newest Projects
