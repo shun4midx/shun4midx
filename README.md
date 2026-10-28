@@ -59,7 +59,6 @@ Here you can find my (mainly handwritten on GoodNotes for Graph Algorithms and C
 
 ### Computer Science Notes
 <p align="center">
-  <a href="https://github.com/shun4midx/CompArchi-Notes"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=CompArchi-Notes&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=1"></a>
   <a href="https://github.com/shun4midx/GraphAlgo-Notes"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=GraphAlgo-Notes&layout=compact&title_color=ff73e8&bg_color=110e45&text_color=94b1ff&border_color=ff73e8&description_lines_count=1"></a>
 </p>
 
