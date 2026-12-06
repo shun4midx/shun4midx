@@ -32,7 +32,7 @@ As a habit, I mostly work on private repositories separate from the main reposit
 #### Legacy Projects
 <p align="center">
   <a href="https://github.com/shun4midx/FQ-HyperLogLog-Autocorrect"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HyperLogLog-Autocorrect&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff"></a>
-  <a href="https://github.com/shun4midx/FQ-HLL-Keyboard"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HLL-Keyboard&layout=compact&title_color=ff00ff&text_color=110e45&bg_color=110e45&border_color=ff00ff&description_lines_count=3"></a>
+  <a href="https://github.com/shun4midx/FQ-HLL-Keyboard"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HLL-Keyboard&layout=compact&title_color=ff00ff&text_color=94b1ff&bg_color=110e45&border_color=ff00ff&description_lines_count=3"></a>
 </p>
 
 ### Taipei MRT Scheduler Projects
