@@ -35,11 +35,17 @@ As a habit, I mostly work on private repositories separate from the main reposit
   <a href="https://github.com/shun4midx/FQ-HLL-Keyboard"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HLL-Keyboard&layout=compact&title_color=ff00ff&text_color=94b1ff&bg_color=110e45&border_color=ff00ff&description_lines_count=3"></a>
 </p>
 
-### Taipei MRT Scheduler Projects
+### Metro Projects
+#### Taipei MRT Scheduler Projects
 <p align="center">
   <a href="https://github.com/shun4midx/Taipei-MRT-Scheduler"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Taipei-MRT-Scheduler&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff"></a>
   <a href="https://github.com/shun4midx/Taipei-MRT-Scheduler-App"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Taipei-MRT-Scheduler-App&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff&description_lines_count=3"></a>
   <a href="https://github.com/shun4midx/Taipei-MRT-TS-Library"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Taipei-MRT-TS-Library&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff&description_lines_count=3"></a>
+</p>
+
+#### Metro Graph Projects
+<p align="center">
+  <a href="https://github.com/shun4midx/Shun4mitro-Graphs"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Shun4mitro-Graphs&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff"></a>
 </p>
 
 ### Notable Miscellaneous Work
