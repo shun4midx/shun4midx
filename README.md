@@ -29,11 +29,14 @@ As a habit, I mostly work on private repositories separate from the main reposit
   <a href="https://github.com/shun4midx/HLLPP-Keyboard"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=HLLPP-Keyboard&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff&description_lines_count=3"></a>
 </p>
 
-#### Legacy Projects
-<p align="center">
-  <a href="https://github.com/shun4midx/FQ-HyperLogLog-Autocorrect"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HyperLogLog-Autocorrect&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff"></a>
-  <a href="https://github.com/shun4midx/FQ-HLL-Keyboard"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HLL-Keyboard&layout=compact&title_color=ff00ff&text_color=94b1ff&bg_color=110e45&border_color=ff00ff&description_lines_count=3"></a>
-</p>
+<details>
+  <summary><b>Legacy Projects (Click to View)</b></summary>
+  <br>
+  <p align="center">
+    <a href="https://github.com/shun4midx/FQ-HyperLogLog-Autocorrect"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HyperLogLog-Autocorrect&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff"></a>
+    <a href="https://github.com/shun4midx/FQ-HLL-Keyboard"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=FQ-HLL-Keyboard&layout=compact&title_color=ff00ff&text_color=94b1ff&bg_color=110e45&border_color=ff00ff&description_lines_count=3"></a>
+  </p>
+</details>
 
 ### Metro Projects
 #### Taipei MRT Scheduler Projects
@@ -60,16 +63,13 @@ As a habit, I mostly work on private repositories separate from the main reposit
   <a href="https://github.com/shun4midx/Pink-Purple-Blue-VSCode-Theme"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Pink-Purple-Blue-VSCode-Theme&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff&description_lines_count=3"></a>
 </p>
 
-## Public GitHub Notes
-Here you can find my LaTeX public notes for Microeconomics I offer during **Fall 2026**, which are fully in English. Click on the repository to access the notes!
-
-### Economics Notes
-<p align="center">
-  <a href="https://github.com/shun4midx/Microeconomics"><img src="https://shun4midx-stats.vercel.app/api/pin/?username=shun4midx&repo=Microeconomics&layout=compact&title_color=ff00ff&bg_color=110e45&text_color=94b1ff&border_color=ff00ff&description_lines_count=2"></a>
-</p>
-
 ## Past Public GitHub Notes
-Here are my public notes for Computer Science and Mathematics I offered during **Spring 2026**, **Fall 2025**, **Spring 2025**, and a reupload of my Algebra notes from Fall 2024. The main content is fully in English, other than few occasional Japanese comments irrelevant to the material. My Spring 2025 notes were informal in nature. I did remove my Computer Networks and Geometry notes I offered in Fall 2025 in this archive, because I'm not proud of the quality, and don't want them in an online archive.
+>[!NOTE]
+>I will stop uploading my notes to public repos for the foreseeable future. There are many things going on with my life, and I don't have the capacity to make notes presentable to the public on a weekly basis anymore. Looking back, the three semesters during which I did so consisted of many ups and downs, yet making these notes gave me a routine to eagerly share newly learnt Mathematics and Computer Science, even when I was unsure of what the future might entail.
+>
+>Thanks to those who have supported me along this journey, whether you read all of my notes, or even just clicked to see them once. Above all, thanks to younger Shun, who was determined to radiate his joy in these notes, and was determined to try even if he wasn't the best. I will still leave these notes up, in case they will be useful to those after me.
+
+Here are my public notes for Mathematics and Computer Science I shared during **Spring 2026**, **Fall 2025**, **Spring 2025**, and a reupload of my Algebra notes from Fall 2024. The main content is fully in English, other than a few occasional Japanese comments irrelevant to the material. My Spring 2025 notes were informal in nature. I did remove my Computer Networks and Geometry notes I offered in Fall 2025 from this archive, because I'm not proud of the quality, and don't want them in an online archive. Coincidentally, all of the notes in this archive consist mainly of handwritten PDFs, even though I did make LaTeX typeset notes before.
 
 <details>
   <summary><b>Spring 2026 (Math Notes)</b></summary>
