@@ -19,9 +19,9 @@ Shun4midx is canonically read as "Tsunami Index" or "Shunami Decks", please don'
 
 In terms of CS, I am especially interested in Graph Algorithms, Probabilistic Sketching, Coding Theory, and other cool areas of Theoretical Computer Science. I love coding things that bridge theory with application, often in C++, and a lot of my work centers around algorithmic design rather than visual interfaces.
 
-## Projects
-As a habit, I mostly work on private repositories separate from the main repository until they seem to be near production. I'm working on a few projects at the moment, but they all don't feel ready to be published yet :)
+... which probably explains why I still haven't made a personal website and have turned my GitHub profile into one instead!
 
+## Projects
 ### HyperLogLog Autocorrection Projects
 #### Newest Projects
 <p align="center">
@@ -115,9 +115,10 @@ Here are my public notes for Mathematics and Computer Science I shared during **
 English and Japanese are what I typically use online! I also am fluent in Mandarin (Traditional Chinese), Cantonese, French, and German, but I may not be as natural when writing in those languages. I also speak some Dutch and Korean. However, feel free to use any of these languages I listed to communicate with me :)
 
 ## Interests
-I love algorithms, the Taipei MRT (and kind of Hong Kong's LRT), Rubik's cubes, listening to music, composing music, and reading cool math in my free time on my own (Although I would be really happy to discuss with others too!). I love anything related to Complex Analysis, Abstract Algebra, Number Theory, and all things discrete.
+I love algorithms, the Taipei MRT (and kind of Hong Kong's LRT), Rubik's cubes, listening to music, [composing music](https://youtu.be/fNU0zx5wI3Q), and reading cool math in my free time on my own (Although I would be really happy to discuss with others too!). I love anything related to Complex Analysis, Abstract Algebra, Number Theory, and all things discrete.
 
 <p align="right">
   <a href="mailto:shun4midx@gmail.com"><img src="https://static.vecteezy.com/system/resources/previews/022/484/516/non_2x/google-mail-gmail-icon-logo-symbol-free-png.png" alt="gmail" width="40" height="40"/></a>
-  <a href="https://discordapp.com/users/1278670248517828650"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/discord-square-color-icon.png" alt="discord" width="40" height="40"/></a>
+  <a href="https://discord.com/users/1278670248517828650" title="Discord: @shun4midx">
+  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/discord-square-color-icon.png" alt="Discord: @shun4midx" width="40" height="40"/></a>
 </p>
